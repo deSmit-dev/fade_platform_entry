@@ -1,0 +1,24 @@
+{
+  "name": "linux_platform_main",
+  "display_name": "Linux Platform Main",
+  "description": "The entry point for the linux platform",
+  "platform": "linux",
+  "dependencies": [
+    {
+      "name": "core",
+      "interface_version": {
+        "major": 0,
+        "minor": 0,
+        "revision": 1
+      }
+    },
+    {
+      "name": "fade_entry",
+      "interface_version": {
+        "major": 0,
+        "minor": 0,
+        "revision": 1
+      }
+    }
+  ]
+}

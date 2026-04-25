@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "name": "fade_platform_entry",
+  "display_name": "Fade Platform Entry",
+  "description": "The platform dependent entry point of the fade framework."
+}
